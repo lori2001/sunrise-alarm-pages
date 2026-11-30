@@ -133,10 +133,11 @@
         <li>your alarms, timers, world clock cities (and their latest weather) and settings;</li>
         <li>audio files you choose to add as alarm sounds, which are copied into the App's private storage;</li>
         <li>
-          if you connect Home Assistant: your Home Assistant address, your login token, the light you pick, its previous
-          state and whether it was last reachable, the people or devices and the zone you pick for "Only if someone's
-          home" (where they are is read when a sunrise is due and isn't kept), and a record of the helpers and sensors
-          the App created there;
+          if you connect Home Assistant: your Home Assistant address, your login token, the lights you pick, their
+          previous state, whether they were last reachable and the last brightness and color seen for each, the lights'
+          serial numbers (to recognize a light you also added as a Matter light), the people or devices and the zone you
+          pick for "Only if someone's home" (where they are is read when a sunrise is due and isn't kept), and a record
+          of the helpers and sensors the App created there;
         </li>
         <li>
           if you choose "This phone" for "Only if someone's home": the places you pin (a point, a radius and the name
@@ -145,12 +146,12 @@
           or sent anywhere;
         </li>
         <li>
-          if you add a Matter light: the light's name, maker, what it can do and how to reach it, and the encryption
-          keys and certificates the App creates on your device to control it, which stay in the App's private storage;
-          and, when you set up a new Matter light, the name of the Wi-Fi network your device is on (read to fill it in)
-          and the Wi-Fi name and password you enter, which are passed only to that light, over Bluetooth, and kept only
-          on your device, the password encrypted and left out of Android's backup, to fill them in for the next light
-          until you tap Forget;
+          if you add a Matter light: the light's name, maker, serial number, what it can do and how to reach it, and the
+          encryption keys and certificates the App creates on your device to control it, which stay in the App's private
+          storage; and, when you set up a new Matter light, the name of the Wi-Fi network your device is on (read to
+          fill it in) and the Wi-Fi name and password you enter, which are passed only to that light, over Bluetooth,
+          and kept only on your device, the password encrypted and left out of Android's backup, to fill them in for the
+          next light until you tap Forget;
         </li>
         <li>if you turn it on, a debug log of the App's own activity, which stays on your device;</li>
         <li>
@@ -192,12 +193,14 @@
       <ul>
         <li>
           <strong>Your Home Assistant server.</strong> If you connect it, the App communicates directly with the Home
-          Assistant address you enter. It signs in with Home Assistant's own login page or a token you provide, controls
-          the light you choose and checks whether it's reachable, reads where the people and devices in your Home
-          Assistant are when a sunrise is due, to tell whether anyone is home (unless you turn this off), and sends the
-          times of your next alarm and next sunrise, when an alarm was last dismissed, when you last snoozed an alarm
-          and dismissed or skipped a sunrise, a regular "last seen" time and, when you disconnect, a "disconnected"
-          time. While connected, it creates date and time helpers and template sensors there, which you can remove when
+          Assistant address you enter. It signs in with Home Assistant's own login page or a token you provide, lists
+          your lights and controls the ones you choose or switch on the Smart lights page (showing changes made in Home
+          Assistant while that page is open), checks whether they're reachable, reads your Home Assistant's device list
+          to recognize lights you also added as Matter lights, reads where the people and devices in your Home Assistant
+          are when a sunrise is due, to tell whether anyone is home (unless you turn this off), and sends the times of
+          your next alarm and next sunrise, when an alarm was last dismissed, when you last snoozed an alarm and
+          dismissed or skipped a sunrise, a regular "last seen" time and, when you disconnect, a "disconnected" time.
+          While connected, it creates date and time helpers and template sensors there, which you can remove when
           disconnecting. Your Home Assistant server is under your own control and responsibility.
         </li>
         <li>
@@ -302,16 +305,16 @@
       <p>
         You agree to use the App lawfully and only with accounts, servers and devices you're allowed to use. You're
         responsible for keeping your phone, your Home Assistant server and its login secure, and for the lights and
-        other devices the App controls through Home Assistant at your request.
+        other devices the App controls at your request, through Home Assistant or directly as Matter lights.
       </p>
 
       <h3 class="card__heading">9. Reliability and no warranty</h3>
       <p>
         We aim to make alarms and timers ring reliably, but the App runs on a device and operating system we don't
         control. Battery saving, the phone's sound and Do Not Disturb settings, permissions you deny, operating system
-        updates, a switched-off or discharged device, or an unreachable Home Assistant server can stop an alarm, timer
-        or sunrise from working. Don't rely on the App as your only way to wake up or be alerted where a missed alert
-        could cause harm to health, safety or property.
+        updates, a switched-off or discharged device, or an unreachable Home Assistant server or light can stop an
+        alarm, timer or sunrise from working. Don't rely on the App as your only way to wake up or be alerted where a
+        missed alert could cause harm to health, safety or property.
       </p>
       <p>
         To the extent permitted by law, the App is provided "as is" and "as available", without warranties of any kind,
