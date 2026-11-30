@@ -136,8 +136,8 @@
           if you connect Home Assistant: your Home Assistant address, your login token, the lights you pick, their
           previous state, whether they were last reachable and the last brightness and color seen for each, the lights'
           serial numbers (to recognize a light you also added as a Matter light), the people or devices and the zone you
-          pick for "Only if someone's home" (where they are is read when a sunrise is due and isn't kept), and a record
-          of the helpers and sensors the App created there;
+          pick for "Only if someone's home" (where they are is read when a sunrise is due, while it fades up and while
+          the Alarm tab is open, and isn't kept), and a record of the helpers and sensors the App created there;
         </li>
         <li>
           if you choose "This phone" for "Only if someone's home": the places you pin (a point, a radius and the name
@@ -196,12 +196,13 @@
           Assistant address you enter. It signs in with Home Assistant's own login page or a token you provide, lists
           your lights and controls the ones you choose or switch on the Smart lights page (showing changes made in Home
           Assistant while that page is open), checks whether they're reachable, reads your Home Assistant's device list
-          to recognize lights you also added as Matter lights, reads where the people and devices in your Home Assistant
-          are when a sunrise is due, to tell whether anyone is home (unless you turn this off), and sends the times of
-          your next alarm and next sunrise, when an alarm was last dismissed, when you last snoozed an alarm and
-          dismissed or skipped a sunrise, a regular "last seen" time and, when you disconnect, a "disconnected" time.
-          While connected, it creates date and time helpers and template sensors there, which you can remove when
-          disconnecting. Your Home Assistant server is under your own control and responsibility.
+          to recognize lights you also added as Matter lights, if you turn on "Only if someone's home", reads where the
+          people and devices you picked in your Home Assistant are when a sunrise is due, while it fades up and while
+          the Alarm tab is open, to tell whether anyone is home, and sends the times of your next alarm and next
+          sunrise, when an alarm was last dismissed, when you last snoozed an alarm and dismissed or skipped a sunrise,
+          a regular "last seen" time and, when you disconnect, a "disconnected" time. While connected, it creates date
+          and time helpers and template sensors there, which you can remove when disconnecting. Your Home Assistant
+          server is under your own control and responsibility.
         </li>
         <li>
           <strong>Matter lights.</strong> If you add a smart light that uses the Matter standard, with a pairing code
