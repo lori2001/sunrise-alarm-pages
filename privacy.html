@@ -67,7 +67,7 @@
   <body>
     <main>
       <h2 class="legal__title">Lumelle: Terms of Use and Privacy Policy</h2>
-      <p class="legal__meta">Last updated: 1 December 2026</p>
+      <p class="legal__meta">Last updated: 4 December 2026</p>
 
       <h3 class="card__heading">1. Who we are and what these terms cover</h3>
       <p>
@@ -115,8 +115,9 @@
       <h3 class="card__heading">4. Privacy: what data the App handles</h3>
       <p>
         <strong>The App doesn't collect your personal data.</strong> It has no user account, no advertising, no tracking
-        and no crash reporting. Unless you opt in to anonymous usage statistics (below), it doesn't send any data to us
-        or to any server we operate. We don't sell or share any personal data about you.
+        and no crash reporting. Unless you opt in to anonymous usage statistics (below), it doesn't send any data about
+        you to us or to any server we operate; it only asks our server for the number of paid-version purchases (below),
+        which sends nothing about you. We don't sell or share any personal data about you.
       </p>
       <p>
         <strong>If you email us</strong> (a question, or a request for the paid version free of charge), we receive your
@@ -234,14 +235,22 @@
         <li>
           <strong>Cloudflare.</strong> If you opt in to anonymous usage statistics, the App sends its reports over an
           encrypted connection to a server we run on Cloudflare's network (Cloudflare, Inc.), which stores them for us.
-          As with any internet request, Cloudflare receives your IP address to deliver it; our server doesn't store it
-          or keep request logs. Cloudflare may process the request outside the EU under its own data processing terms
-          and privacy policy.
+          Whether or not you opt in, when you open the paid version screen the App asks the same server, at most once a
+          day, how many paid-version purchases there have been, to draw a star for each one; that request contains no
+          data about you or your device. As with any internet request, Cloudflare receives your IP address to deliver
+          these requests; our server doesn't store it or keep request logs. We process the IP address only to answer the
+          request, based on our legitimate interest in providing this part of the App (Article 6(1)(f) GDPR). Cloudflare
+          may process the request outside the EU under its own data processing terms and privacy policy.
         </li>
         <li>
           <strong>Google Play.</strong> Downloads, updates and the purchase of the paid version are handled by Google
           Play under Google's terms and privacy policy. To know whether you've bought the paid version, the App asks the
-          Google Play app on your device each time it opens; we don't receive your purchase or payment details.
+          Google Play app on your device each time it opens. When the paid version is bought, or a purchase is cancelled
+          or refunded, Google Play notifies our server (through Google Cloud Pub/Sub) with that purchase's identifier,
+          so the number of purchases above counts each purchase once and leaves out refunded ones. Our server stores
+          only a one-way hash of that identifier and whether the purchase was refunded; it never receives your name,
+          email address or payment details. We process this based on our legitimate interest in showing an accurate
+          number of purchases (Article 6(1)(f) GDPR).
         </li>
       </ul>
 
@@ -266,7 +275,8 @@
         </li>
         <li>
           internet and network access, used only for Home Assistant, Matter lights on your local network, World clock's
-          city search and weather, and, if you opt in, the anonymous usage statistics;
+          city search and weather, the number of paid-version purchases and, if you opt in, the anonymous usage
+          statistics;
         </li>
         <li>
           location, including "all the time", only if you choose "This phone" for "Only if someone's home", so a sunrise
