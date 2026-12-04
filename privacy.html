@@ -136,9 +136,10 @@
         <li>
           if you connect Home Assistant: your Home Assistant address, your login token, the lights you pick, their
           previous state, whether they were last reachable and the last brightness and color seen for each, the lights'
-          serial numbers (to recognize a light you also added as a Matter light), the people or devices and the zone you
-          pick for "Only if someone's home" (where they are is read when a sunrise is due, while it fades up and while
-          the Alarm tab is open, and isn't kept), and a record of the helpers and sensors the App created there;
+          serial numbers and the Matter ids Home Assistant knows them by (to recognize a light you also added as a
+          Matter light), the people or devices and the zone you pick for "Only if someone's home" (where they are is
+          read when a sunrise is due, while it fades up and while the Alarm tab is open, and isn't kept), and a record
+          of the helpers and sensors the App created there;
         </li>
         <li>
           if you choose "This phone" for "Only if someone's home": the places you pin (a point, a radius and the name
@@ -147,12 +148,12 @@
           or sent anywhere;
         </li>
         <li>
-          if you add a Matter light: the light's name, maker, serial number, what it can do and how to reach it, and the
-          encryption keys and certificates the App creates on your device to control it, which stay in the App's private
-          storage; and, when you set up a new Matter light, the name of the Wi-Fi network your device is on (read to
-          fill it in) and the Wi-Fi name and password you enter, which are passed only to that light, over Bluetooth,
-          and kept only on your device, the password encrypted and left out of Android's backup, to fill them in for the
-          next light until you tap Forget;
+          if you add a Matter light: the light's name, maker, serial number, the ids it has in the apps it's set up in,
+          what it can do and how to reach it, and the encryption keys and certificates the App creates on your device to
+          control it, which stay in the App's private storage; and, when you set up a new Matter light, the name of the
+          Wi-Fi network your device is on (read to fill it in) and the Wi-Fi name and password you enter, which are
+          passed only to that light, over Bluetooth, and kept only on your device, the password encrypted and left out
+          of Android's backup, to fill them in for the next light until you tap Forget;
         </li>
         <li>
           whether you've bought Lumelle Plus, as Google Play last reported it, so it stays unlocked without an internet
@@ -266,8 +267,9 @@
           your phone (each can be turned on or off in the App);
         </li>
         <li>
-          running in the foreground while ringing, starting after the phone restarts, vibration and keeping the device
-          awake, so a ring isn't cut short or lost;
+          running in the foreground while an alarm or timer rings and while a sunrise fades your lights up, starting
+          after the phone restarts, vibration and keeping the device awake, so a ring or sunrise isn't cut short or
+          lost;
         </li>
         <li>
           on Xiaomi, Redmi and POCO phones also Autostart, background pop-ups and showing on the lock screen, which
