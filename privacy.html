@@ -67,12 +67,12 @@
   <body>
     <main>
       <h2 class="legal__title">Lumelle: Terms of Use and Privacy Policy</h2>
-      <p class="legal__meta">Last updated: 4 December 2026</p>
+      <p class="legal__meta">Last updated: 5 December 2026</p>
 
       <h3 class="card__heading">1. Who we are and what these terms cover</h3>
       <p>
-        Lumelle (the "App") is developed and provided by Szoke András-Loránd ("Lorand"), an independent developer acting as a
-        natural person ("we", "us", "our"). You can contact us at
+        Lumelle (the "App") is developed and provided by Szoke András-Loránd ("Lorand"), an independent developer acting as
+        a natural person ("we", "us", "our"). You can contact us at
         <a class="card__link card__link--inline" href="mailto:lori.szoke@gmail.com">lori.szoke@gmail.com</a>.
       </p>
       <p>
@@ -131,7 +131,10 @@
       </p>
       <p>The App processes the following data only on your device, to provide the features you use:</p>
       <ul>
-        <li>your alarms, timers, world clock cities (and their latest weather) and settings;</li>
+        <li>
+          your alarms, timers, world clock cities (and their latest weather) and settings, including the Home Assistant
+          weather entity and World clock city you pick for the Dawn chorus alarm sound;
+        </li>
         <li>audio files you choose to add as alarm sounds, which are copied into the App's private storage;</li>
         <li>
           if you connect Home Assistant: your Home Assistant address, your login token, the lights you pick, their
@@ -204,7 +207,8 @@
           Assistant while that page is open), checks whether they're reachable, reads your Home Assistant's device list
           to recognize lights you also added as Matter lights, if you turn on "Only if someone's home", reads where the
           people and devices you picked in your Home Assistant are when a sunrise is due, while it fades up and while
-          the Alarm tab is open, to tell whether anyone is home, and sends the times of your next alarm and next
+          the Alarm tab is open, to tell whether anyone is home, reads the weather entity you pick in Alarm settings when
+          an alarm with the Dawn chorus sound rings, to tell whether it's raining, and sends the times of your next alarm and next
           sunrise, when an alarm was last dismissed, when you last snoozed an alarm and dismissed or skipped a sunrise,
           a regular "last seen" time and, when you disconnect, a "disconnected" time. While connected, it creates date
           and time helpers and template sensors there, which you can remove when disconnecting. Your Home Assistant
@@ -224,9 +228,12 @@
         </li>
         <li>
           <strong>Open-Meteo weather.</strong> While World clock is open, the App asks Open-Meteo's forecast service
-          (api.open-meteo.com) for the current weather of the cities you added, at most about every 30 minutes. It sends
-          only those cities' coordinates, rounded to about a kilometre, never your device's location. Open-Meteo also
-          receives your IP address. Their own privacy policy applies.
+          (api.open-meteo.com) for the current weather of the cities you added, at most about every 30 minutes, sending
+          only those cities' coordinates, rounded to about a kilometre. When an alarm with the Dawn chorus sound rings,
+          the App asks Open-Meteo once whether it's raining: at your device's location, rounded to about a kilometre, if
+          you have already allowed the App location access (it never asks for it for this); otherwise, if your Home
+          Assistant's weather can't say, at the World clock city you picked in Alarm settings. Open-Meteo also receives
+          your IP address. Their own privacy policy applies.
         </li>
         <li>
           <strong>Voice assistants.</strong> If you ask a voice assistant such as Gemini or Google Assistant to set an
@@ -277,7 +284,7 @@
         </li>
         <li>
           internet and network access, used only for Home Assistant, Matter lights on your local network, World clock's
-          city search and weather, the number of Lumelle Plus purchases and, if you opt in, the anonymous usage
+          city search and weather, the Dawn chorus sound's weather, the number of Lumelle Plus purchases and, if you opt in, the anonymous usage
           statistics;
         </li>
         <li>
@@ -285,7 +292,9 @@
           can check whether your device is in a place you pinned while the App is closed. It's optional, and without it
           the light simply fades up. When you set up a new Matter light, the App may also ask for location (while in
           use) to list the Wi-Fi networks nearby, which Android only shows apps with it; your location isn't read then,
-          and without it you type the network's name.
+          and without it you type the network's name. If you've allowed location for either, the App also reads it when
+          an alarm with the Dawn chorus sound rings, to ask Open-Meteo whether it's raining there; it never asks for
+          location for that.
         </li>
         <li>
           nearby devices (Bluetooth; on Android 11 and older, location), only when you set up a new Matter light, to
