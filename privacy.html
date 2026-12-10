@@ -131,10 +131,7 @@
       </p>
       <p>The App processes the following data only on your device, to provide the features you use:</p>
       <ul>
-        <li>
-          your alarms, timers, world clock cities (and their latest weather) and settings, including the Home Assistant
-          weather entity and World clock city you pick in Alarm settings for the rain added to alarms;
-        </li>
+        <li>your alarms, timers, world clock cities (and their latest weather) and settings;</li>
         <li>audio files you choose to add as alarm sounds, which are copied into the App's private storage;</li>
         <li>
           if you connect Home Assistant: your Home Assistant address, your login token, the lights you pick, their
@@ -214,12 +211,12 @@
           entity lists to recognize lights you also added as Matter lights and to find lights it controls through
           Zigbee, if you turn on "Only if someone's home", reads where the people and devices you picked in your Home
           Assistant are when a sunrise is due, while it fades up and while the Alarm tab is open, to tell whether anyone
-          is home, reads the weather entity you pick in Alarm settings when an alarm rings or its sunrise shows on the
-          screen, to tell whether it's raining, and sends the times of your next alarm and next sunrise, when an alarm
-          was last dismissed, when you last snoozed an alarm and dismissed or skipped a sunrise, a regular "last seen"
-          time and, when you disconnect, a "disconnected" time. While connected, it creates date and time helpers and
-          template sensors there, which you can remove when disconnecting. Your Home Assistant server is under your own
-          control and responsibility.
+          is home, reads its weather entities when an alarm rings or its sunrise shows on the screen, if your device's
+          location can't be used, to tell whether it's raining, and sends the times of your next alarm and next sunrise,
+          when an alarm was last dismissed, when you last snoozed an alarm and dismissed or skipped a sunrise, a regular
+          "last seen" time and, when you disconnect, a "disconnected" time. While connected, it creates date and time
+          helpers and template sensors there, which you can remove when disconnecting. Your Home Assistant server is
+          under your own control and responsibility.
         </li>
         <li>
           <strong>Matter lights.</strong> If you add a smart light that uses the Matter standard, with a pairing code
@@ -238,9 +235,9 @@
           (api.open-meteo.com) for the current weather of the cities you added, at most about every 30 minutes, sending
           only those cities' coordinates, rounded to about a kilometre. When an alarm rings or its sunrise shows on the
           screen, the App asks Open-Meteo whether it's raining, at most about every 10 minutes: at your device's
-          location, rounded to about a kilometre, if you have allowed the App location access; otherwise, if your Home
-          Assistant's weather can't say, at the World clock city you picked in Alarm settings. Open-Meteo also receives
-          your IP address. Their own privacy policy applies.
+          location, rounded to about a kilometre, if you have allowed the App location access (otherwise it reads your
+          Home Assistant's weather instead, if connected). Open-Meteo also receives your IP address. Their own privacy
+          policy applies.
         </li>
         <li>
           <strong>Voice assistants.</strong> If you ask a voice assistant such as Gemini or Google Assistant to set an
