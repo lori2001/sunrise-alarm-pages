@@ -67,7 +67,7 @@
   <body>
     <main>
       <h2 class="legal__title">Lumelle: Terms of Use and Privacy Policy</h2>
-      <p class="legal__meta">Last updated: 10 December 2026</p>
+      <p class="legal__meta">Last updated: 11 December 2026</p>
 
       <h3 class="card__heading">1. Who we are and what these terms cover</h3>
       <p>
@@ -146,7 +146,7 @@
           if you choose "This phone" for "Only if someone's home": the places you pin (a point, a radius and the name
           you give it), and your device's location, which is read when a sunrise is about to start and while it fades
           up, when you pin a place, and while the Alarm tab is open, is compared with your pinned places only on your
-          device and isn't kept (the separate rain check in section 5 sends a rounded location);
+          device and isn't kept (the separate weather check in section 5 sends a rounded location);
         </li>
         <li>
           if you add a Matter light: the light's name, maker, serial number, the ids it has in the apps it's set up in,
@@ -213,11 +213,11 @@
           Assistant are when a sunrise is due, while it fades up and while the Alarm tab is open, to tell whether anyone
           is home, reads its weather (the weather entity you pick on the App's Home Assistant page, one the App picks by
           itself, or none if you choose None) when an alarm rings or its sunrise shows on the screen, if your device's
-          location can't be used, to tell whether it's raining, and sends the times of your next alarm and next sunrise,
-          when an alarm was last dismissed, when you last snoozed an alarm and dismissed or skipped a sunrise, a regular
-          "last seen" time and, when you disconnect, a "disconnected" time. While connected, it creates date and time
-          helpers and template sensors there, which you can remove when disconnecting. Your Home Assistant server is
-          under your own control and responsibility.
+          location can't be used, to tell whether it's raining and show the weather and temperature, and sends the times
+          of your next alarm and next sunrise, when an alarm was last dismissed, when you last snoozed an alarm and
+          dismissed or skipped a sunrise, a regular "last seen" time and, when you disconnect, a "disconnected" time.
+          While connected, it creates date and time helpers and template sensors there, which you can remove when
+          disconnecting. Your Home Assistant server is under your own control and responsibility.
         </li>
         <li>
           <strong>Matter lights.</strong> If you add a smart light that uses the Matter standard, with a pairing code
@@ -235,10 +235,10 @@
           <strong>Open-Meteo weather.</strong> While World clock is open, the App asks Open-Meteo's forecast service
           (api.open-meteo.com) for the current weather of the cities you added, at most about every 30 minutes, sending
           only those cities' coordinates, rounded to about a kilometre. When an alarm rings or its sunrise shows on the
-          screen, the App asks Open-Meteo whether it's raining, at most about every 10 minutes: at your device's
-          location, rounded to about a kilometre, if you have allowed the App location access (otherwise it reads your
-          Home Assistant's weather instead, if connected). Open-Meteo also receives your IP address. Their own privacy
-          policy applies.
+          screen, the App asks Open-Meteo for the current weather (whether it's raining, and the temperature), at most
+          about every 10 minutes: at your device's location, rounded to about a kilometre, if you have allowed the App
+          location access (otherwise it reads your Home Assistant's weather instead, if connected). Open-Meteo also
+          receives your IP address. Their own privacy policy applies.
         </li>
         <li>
           <strong>Voice assistants.</strong> If you ask a voice assistant such as Gemini or Google Assistant to set an
@@ -290,18 +290,18 @@
         </li>
         <li>
           internet and network access, used only for Home Assistant, Matter lights on your local network, World clock's
-          city search and weather, the weather for the rain added to alarms, the number of Lumelle Plus purchases and,
-          if you opt in, the anonymous usage statistics;
+          city search and weather, the weather for alarms (the rain added to them and the weather on their screen), the
+          number of Lumelle Plus purchases and, if you opt in, the anonymous usage statistics;
         </li>
         <li>
           location, including "all the time", which is optional. The App asks for it only if you tap Location on its
           setup screen or choose "This phone" for "Only if someone's home". It's used, also while the App is closed, to
           check whether your device is in a place you pinned when a sunrise is about to start (without it the light
-          simply fades up), and to ask Open-Meteo whether it's raining where you are when an alarm rings or its sunrise
-          shows on the screen. When you set up a new Matter light, the App may also ask for location (while in use) to
-          list the Wi-Fi networks nearby, which Android only shows apps with it; your location isn't read then, and
-          without it you type the network's name. Once location is allowed, for whichever of these, the App uses it for
-          the weather too.
+          simply fades up), and to ask Open-Meteo for the weather where you are when an alarm rings or its sunrise shows
+          on the screen. When you set up a new Matter light, the App may also ask for location (while in use) to list
+          the Wi-Fi networks nearby, which Android only shows apps with it; your location isn't read then, and without
+          it you type the network's name. Once location is allowed, for whichever of these, the App uses it for the
+          weather too.
         </li>
         <li>
           nearby devices (Bluetooth; on Android 11 and older, location), only when you set up a new Matter light, to
